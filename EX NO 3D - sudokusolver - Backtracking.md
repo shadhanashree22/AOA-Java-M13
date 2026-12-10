@@ -25,8 +25,8 @@ For example:
 ```
 /*
 Program to implement Reverse a String
-Developed by: Amruthavarshini Gopal
-Register Number: 212223230013 
+Developed by: S V SHADHANASHREE
+Register Number: 212223230202
 */
 import java.util.Scanner;
 
